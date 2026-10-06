@@ -49,7 +49,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/insiders_clustering.ipynb
 ```
 
-**Dados:** [E-Commerce Data — Kaggle](https://www.kaggle.com/datasets/carrie1/ecommerce-data). Salve como `data/Ecommerce.csv`.
+**Dados:** [High Value Customers Identification — Kaggle](https://www.kaggle.com/datasets/vik2012kvs/high-value-customers-identification). Salve como `data/Ecommerce.csv`.
 
 ## Próximos passos
 
